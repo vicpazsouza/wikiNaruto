@@ -1,0 +1,272 @@
+/* ========================= */
+/* SITE */
+/* ========================= */
+
+body{
+
+    /* REMOVE ESPAÇOS PADRÃO */
+    margin: 0;
+
+    /* ALTURA TOTAL DA TELA */
+    min-height: 100vh;
+
+    /* FLEXBOX */
+    display: flex;
+
+    /* ORGANIZA EM COLUNA */
+    flex-direction: column;
+
+    /* CENTRALIZA HORIZONTAL */
+    align-items: center;
+
+    /* CENTRALIZA VERTICAL */
+    justify-content: center;
+
+    /* FUNDO DEGRADE */
+    background: linear-gradient(135deg, #2c76ff, #1be9db);
+
+    /* FONTE */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+
+/* ========================= */
+/* MENU */
+/* ========================= */
+
+.menu{
+
+    width: 100%;
+
+    background-color: #111;
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+}
+
+
+
+/* LISTA DO MENU */
+.menu ul{
+
+    list-style: none;
+
+    margin: 0;
+
+    padding: 0;
+
+    display: flex;
+}
+
+
+
+/* ITENS */
+.menu li{
+
+    position: relative;
+}
+
+
+
+/* LINKS */
+.menu a{
+
+    display: block;
+
+    padding: 20px;
+
+    color: white;
+
+    text-decoration: none;
+}
+
+
+
+/* HOVER MENU */
+.menu a:hover{
+
+    background-color: #333;
+}
+
+
+
+
+
+/* ========================= */
+/* SUBMENU */
+/* ========================= */
+
+.submenu{
+
+    /* ESCONDIDO */
+    display: none;
+
+    position: absolute;
+
+    top: 60px;
+
+    left: 0;
+
+    background-color: #222;
+
+    min-width: 220px;
+
+    flex-direction: column;
+}
+
+
+
+/* ITENS DO SUBMENU */
+.submenu li{
+
+    color: white;
+
+    padding: 15px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+
+/* HOVER DOS JOGOS */
+.submenu li:hover{
+
+    background-color: #444;
+}
+
+
+
+
+
+/* ========================= */
+/* CARD */
+/* ========================= */
+
+.card{
+
+    width: 320px;
+
+    background-color: white;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+
+    margin-top: 100px;
+}
+
+
+
+/* EFEITO CARD */
+.card:hover{
+
+    transform: scale(1.03);
+}
+
+
+
+
+
+/* ========================= */
+/* IMAGEM */
+/* ========================= */
+
+.card img{
+
+    width: 100%;
+
+    height: 350px;
+
+    object-fit: cover;
+
+    transition: 0.3s;
+}
+
+
+
+
+
+/* ========================= */
+/* TITULO */
+/* ========================= */
+
+.card h1{
+
+    font-size: 32px;
+
+    color: #222;
+
+    margin-top: 20px;
+}
+
+
+
+
+
+/* ========================= */
+/* TEXTO */
+/* ========================= */
+
+.card p{
+
+    color: #666;
+
+    padding: 0 20px;
+
+    font-size: 17px;
+
+    line-height: 1.5;
+}
+
+
+
+
+
+/* ========================= */
+/* BOTÃO */
+/* ========================= */
+
+.card button{
+
+    margin: 20px;
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: #ff7300;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+
+/* HOVER BOTÃO */
+.card button:hover{
+
+    background-color: #d85f00;
+
+    transform: scale(1.05);
+}

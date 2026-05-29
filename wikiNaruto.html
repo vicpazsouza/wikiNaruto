@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <!-- CONFIGURAÇÃO DE CARACTERES -->
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVIDADE -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- TÍTULO DO SITE -->
+    <title>Card Gamer</title>
+
+    <!-- CONECTANDO CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- MENU -->
+    <!-- ========================= -->
+
+    <nav class="menu">
+
+        <ul>
+
+            <!-- ITEM DO MENU -->
+            <li>
+                <a href="#">
+                    Início
+                </a>
+            </li>
+
+            <!-- MENU COM DROPDOWN -->
+            <li class="dropdown">
+
+                <a href="#">
+                    Jogos
+                </a>
+
+                <!-- SUBMENU -->
+                <ul class="submenu" id="submenu">
+
+                    <!-- 
+                    QUANDO CLICAR:
+                    chama a função trocarJogo()
+                    enviando:
+                    imagem
+                    titulo
+                    descrição
+                    -->
+
+                    <li onclick="trocarJogo(
+                    'naruto.jpeg',
+                    'NARUTO',
+                    'Explore e seja bem-vindo ao mundo ninja'
+                    )">
+
+                        Naruto Storm
+
+                    </li>
+
+                    <li onclick="trocarJogo(
+                    'dragonball.jpg',
+                    'DRAGON BALL',
+                    'Lute ao lado dos guerreiros sayajins'
+                    )">
+
+                        Dragon Ball
+
+                    </li>
+
+                    <li onclick="trocarJogo(
+                    'freefire.jpg',
+                    'FREE FIRE',
+                    'Sobreviva até o final da partida'
+                    )">
+
+                        Free Fire
+
+                    </li>
+
+                    <li onclick="trocarJogo(
+                    'minecraft.jpg',
+                    'MINECRAFT',
+                    'Construa mundos infinitos'
+                    )">
+
+                        Minecraft
+
+                    </li>
+
+                </ul>
+
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+
+
+
+    <!-- ========================= -->
+    <!-- CARD -->
+    <!-- ========================= -->
+
+    <div class="card">
+
+        <!-- IMAGEM -->
+        <img
+            id="imagem"
+            src="naruto.jpeg"
+            alt="Naruto"
+        >
+
+        <!-- TÍTULO -->
+        <h1 id="titulo">
+            NARUTO
+        </h1>
+
+        <!-- TEXTO -->
+        <p id="texto">
+
+            Explore e seja bem-vindo ao mundo ninja
+
+        </p>
+
+        <!-- BOTÃO -->
+        <button onclick="mensagem()">
+
+            Jogar Agora
+
+        </button>
+
+    </div>
+
+
+
+
+
+    <!-- CONECTANDO JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
